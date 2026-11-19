@@ -14,6 +14,7 @@ I’m currently learning about Options and Alpha.<br>💬 Reach out to me: parth
 ## Featured Projects:
 | Project | Description | Tech |
 |---|---|---|
+| [Free-hub](https://github.com/f220b/Free-hub) | Personal iPhone app in SwiftUI (iOS 26). Keep a library of your favorite websites, and watch movies and series through Stremio-style add-ons, with catalogs, search and in-app playback. Built-in torrent streaming is planned. | Swift, Shell |
 | [CodeChef Contest → Calendar](https://github.com/f220b/codechef-contest-to-calendar) | Adds upcoming CodeChef contests to Apple iCloud and/or Google Calendar, with reminders and duplicate detection | JavaScript, Chrome Extension, CalDAV, Google Calendar API |
 | [Disney+ Hotstar Subs](https://github.com/f220b/Disney_Hotstar_Subs) | Restyles Hotstar subtitles (font, size, color, outline, position) with a live preview and an option to hide the watermark | JavaScript, Chrome Extension (MV3) |
 | [Auto-Youtube](https://github.com/f220b/Auto-Youtube) | Locks YouTube to your chosen playback quality (144p–8K) with smart fallback and optional autopause | JavaScript, Chrome Extension |
